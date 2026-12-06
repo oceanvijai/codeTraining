@@ -93,15 +93,15 @@ public class MaxSubArraySum{
 
   public int maxSubArray(int[] nums) {
         int runningSum = 0; // Keep adding all nums all we iterate the sum
-        int minSubArraySum = 0; // Track the min subarray sum
+        int minPrefixSum = 0; // Track the min subarray sum
         // Defference of the above two will give us the max subarray sum
         int ans = Integer.MIN_VALUE;
 
         for(int i = 0; i < nums.length; i++){
             runningSum += nums[i];
-            ans = Math.max(ans, runningSum - minSubArraySum);
+            ans = Math.max(ans, runningSum - minPrefixSum);
             
-            minSubArraySum = Math.min(minSubArraySum, runningSum);
+            minPrefixSum = Math.min(minPrefixSum, runningSum);
         }
 
         return ans;
