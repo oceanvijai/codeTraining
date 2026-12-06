@@ -7,7 +7,7 @@ public class MaxSubArraySum{
 
     Approach 2: Segment tree O(n)
 
-    Approach 3: Kadane modified O(n) by finding minimum subArray sum
+    Approach 3: Kadane modified O(n) by finding minimum prefix sum
 
     here we can see Approach 2 & 3
 
@@ -85,9 +85,9 @@ public class MaxSubArraySum{
 
 
    /**
-      Approach 3: Kadane modified O(n) by finding minimum subArray sum
+      Approach 3: Kadane modified O(n) by finding minimum prefix sum
 
-      As we go try and keep track of the min sub array sum so far and subract it from the running sum to get the max subarray
+      As we go try and keep track of the min prefix sum so far and subract it from the running sum to get the max subarray
 
   **/
 
